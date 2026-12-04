@@ -1,0 +1,12 @@
+numpy
+scipy
+pandas
+matplotlib
+opencv-python-headless
+scikit-image
+scikit-learn
+nibabel
+tensorflow
+streamlit
+pyngrok
+gdown
